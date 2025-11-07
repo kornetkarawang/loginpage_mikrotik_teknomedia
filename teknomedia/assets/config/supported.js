@@ -1,0 +1,1 @@
+document.write('TeFa TJKT SMK Teknologi Karawang') //Sesuaikan

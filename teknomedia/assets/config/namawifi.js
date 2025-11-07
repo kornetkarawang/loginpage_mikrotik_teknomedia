@@ -1,0 +1,1 @@
+document.write('TECHNOMEDIA.NET') //Ganti dengan Nama Wifi Agan
